@@ -1,0 +1,1 @@
+# inventario-hardware-de-red
